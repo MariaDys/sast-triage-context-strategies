@@ -1,0 +1,24 @@
+# Data (too large / proprietary)
+sast_data/repos/
+sast_data/chroma/
+sast_data/chroma_fewshot/
+*.json.bak
+
+# Dataset (download separately)
+sast_data/sastbench-v0.1-feb2026.json
+
+# Environment
+sast_env/
+.env
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys
+.env
